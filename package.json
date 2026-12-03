@@ -146,7 +146,7 @@
   },
   "packageManager": "pnpm@10.17.1",
   "dependencies": {
-    "tar": "^7.5.20",
+    "tar": "^8.0.2",
     "yaml": "^2.8.3"
   }
 }
